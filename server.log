@@ -1,0 +1,20 @@
+nohup: ignoring input
+INFO:     Started server process [1247712]
+INFO:     Waiting for application startup.
+2026-07-28 15:45:19,507 INFO httpx: HTTP Request: POST https://clob.polymarket.com/auth/api-key "HTTP/2 400 Bad Request"
+2026-07-28 15:45:19,566 INFO httpx: HTTP Request: GET https://clob.polymarket.com/auth/derive-api-key "HTTP/2 200 OK"
+2026-07-28 15:45:19,943 INFO httpx: HTTP Request: GET https://relayer-v2.polymarket.com/deployed?address=0xb234AEEd84E8F4Aa0A20Ec04D22e4439EA114364&type=SAFE "HTTP/2 200 OK"
+2026-07-28 15:45:19,944 INFO accounts: Account 'Main Trading Account' connected (0xb234aeed...)
+2026-07-28 15:45:19,944 INFO mini-api: mini-api started
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8899 (Press CTRL+C to quit)
+/home/leo/mini-api/venv/lib/python3.12/site-packages/fastapi/routing.py:142: FastAPIDeprecationWarning: ORJSONResponse is deprecated, FastAPI now serializes data directly to JSON bytes via Pydantic when a return type or response model is set, which is faster and doesn't need a custom response class. Read more in the FastAPI docs: https://fastapi.tiangolo.com/advanced/custom-response/#orjson-or-response-model and https://fastapi.tiangolo.com/tutorial/response-model/
+  response = await f(request)
+INFO:     127.0.0.1:42366 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58802 - "GET /accounts HTTP/1.1" 200 OK
+2026-07-28 15:45:47,573 INFO httpx: HTTP Request: GET https://gamma-api.polymarket.com/markets/keyset?closed=false&limit=2 "HTTP/2 200 OK"
+INFO:     127.0.0.1:58818 - "GET /markets?limit=2 HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [1247712]
